@@ -8,11 +8,11 @@
         <version>4.0.6</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
-    <groupId>com.wggoicha</groupId>
-    <artifactId>backend</artifactId>
+    <groupId>com.torresalarcon</groupId>
+    <artifactId>corporacion-torres-alarcon-backend</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>wg-goicha-backend</name>
-    <description>wg-goicha-backend</description>
+    <name>Corporacion Torres Alarcon Backend</name>
+    <description>Backend de Corporacion Torres y Alarcon</description>
     <url/>
     <licenses>
         <license/>
@@ -67,7 +67,19 @@
             <groupId>com.mysql</groupId>
             <artifactId>mysql-connector-j</artifactId>
             <scope>runtime</scope>
-
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-flyway</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.flywaydb</groupId>
+            <artifactId>flyway-mysql</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.h2database</groupId>
+            <artifactId>h2</artifactId>
+            <scope>test</scope>
         </dependency>
         <dependency>
             <groupId>com.cloudinary</groupId>

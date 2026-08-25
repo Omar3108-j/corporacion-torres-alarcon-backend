@@ -54,3 +54,11 @@ application-local.yml
 ### Sistema operativo ###
 .DS_Store
 Thumbs.db
+
+### Temporales del proyecto ###
+output/
+tmp/
+
+### Temporales del proyecto ###
+output/
+tmp/
