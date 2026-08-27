@@ -32,7 +32,15 @@ Si `usuarios` está vacía, el arranque crea un administrador únicamente cuando
 
 ## Ejecución local
 
-Con las variables de entorno configuradas y la base vacía creada:
+El archivo `application-local.properties`, ubicado en la raíz del backend, se importa de
+forma opcional y contiene únicamente la configuración local que no debe versionarse. Esto
+permite iniciar `TorresAlarconBackendApplication` directamente con **Run** desde IntelliJ.
+El archivo está excluido por `.gitignore` y no se incluye en el JAR.
+
+En producción el archivo no existe y `JWT_SECRET` continúa obteniéndose de la variable de
+entorno configurada en la VPS.
+
+También puede iniciarse localmente desde Maven:
 
 ```powershell
 .\mvnw.cmd spring-boot:run
